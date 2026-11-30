@@ -42,9 +42,7 @@ Currently, I'm expanding my backend development skills through the MERN stack wh
 
 ---
 
-https://chatgpt.com/s/i_6b0cfd03a42081918582d2962dd40c5f https://chatgpt.com/s/i_6b0cfd2e5ea08191af6b9d795703ff97 
-https://chatgpt.com/s/i_6b0cfd3d24a48191ab58e42d6119f885 https://chatgpt.com/s/i_6b0cfd5dee248191ad5ad26934c50b55 
-https://chatgpt.com/s/i_6b0cfd6954e4819198e14f7da16b341a
+cs 
 
 
 ## 🚀 Featured Projects
