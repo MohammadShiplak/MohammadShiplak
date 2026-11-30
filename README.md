@@ -42,7 +42,7 @@ Currently, I'm expanding my backend development skills through the MERN stack wh
 
 ---
 
-(https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
+https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev
 
 
 ## 🚀 Featured Projects
