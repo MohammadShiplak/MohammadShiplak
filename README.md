@@ -1,18 +1,82 @@
-## Hi there 👋
+# Hi, I'm Mohammad 👋
 
-<!--
-**MohammadShiplak/MohammadShiplak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Backend Developer | ASP.NET Core | C# | SQL Server
 
-Here are some ideas to get you started:
+I'm a self-taught developer passionate about building reliable, secure, and maintainable backend applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My primary focus is **backend development with C# and ASP.NET Core**. I enjoy designing RESTful APIs, working with relational databases, implementing authentication and authorization, and applying software engineering principles to real-world projects.
 
-html
+Currently, I'm expanding my backend development skills through the MERN stack while continuing to strengthen my .NET expertise.
+
+---
+
+## 🛠️ Technical Skills
+
+**Backend Development**
+- C#
+- ASP.NET Core Web API
+- Entity Framework Core
+- RESTful API Design
+- LINQ
+- JWT Authentication & Role-Based Authorization
+
+**Databases**
+- Microsoft SQL Server
+- T-SQL
+- Database Design
+- Entity Framework Core Migrations
+
+**Frontend Development**
+- JavaScript
+- TypeScript
+- React.js
+- Redux Toolkit
+- Tailwind CSS
+
+**Software Engineering**
+- Object-Oriented Programming (OOP)
+- SOLID Principles
+- Repository Pattern
+- Layered Architecture
+- Asynchronous Programming
+
+---
+
+## 🚀 Featured Projects
+
+### Clinic Management System
+A full-stack application designed to streamline clinic operations and appointment management.
+
+**Technologies:** ASP.NET Core 8, Entity Framework Core, SQL Server, React.js, TypeScript, Redux Toolkit.
+
+**Key Features:**
+- Patient and doctor management.
+- Appointment booking and management.
+- Doctor availability and scheduling.
+- JWT authentication and role-based authorization.
+- Search, filtering, sorting, and pagination.
+- In-app notifications and email reminders.
+
+[View Repository](https://github.com/MohammadShiplak/clinic-backend)
+
+---
+
+## 📚 Currently Learning
+
+- Node.js and Express.js
+- MongoDB
+- MERN Stack Development
+- Backend Testing
+- Docker and Deployment
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- **GitHub:** [@MohammadShiplak](https://github.com/MohammadShiplak)
+- **Email:** YOUR_EMAIL_ADDRESS
+
+---
+
+*Always learning, building, and improving as a software developer.*
